@@ -5,7 +5,7 @@ import fs from 'node:fs';
 const USER = 'nickolas543';
 const SKIP = [
   'nickolas543', // this profile repository
-  // Already counted inside smart-pool-guardian-app
+  // Already counted inside Smart-Pool-Guardian-App
   'Smart-Pool-Guardian',
   'Smart-Pool-Guardian-FrontEnd',
 ];
