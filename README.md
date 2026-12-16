@@ -17,15 +17,15 @@ Systems engineering at UPC, Peru. Right now I'm focused on web development.
 
 **💻 Languages**
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-languages-dark.svg"><img src="assets/stack-languages-light.svg" alt="JavaScript, TypeScript, HTML, CSS, Python, Java, C++"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-languages-dark.svg"><img src="assets/stack-languages-light.svg" alt="JavaScript, TypeScript, HTML, CSS, Python, Java, C++, C#"></picture></p>
 
 **📖 Frameworks and Libraries**
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-frameworks-dark.svg"><img src="assets/stack-frameworks-light.svg" alt="React, Angular, Spring Boot, Node.js, Tailwind CSS, Vite"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-frameworks-dark.svg"><img src="assets/stack-frameworks-light.svg" alt="React, Angular, Spring Boot, .NET, Node.js, Tailwind CSS, Vite"></picture></p>
 
 **💾 Databases**
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-databases-dark.svg"><img src="assets/stack-databases-light.svg" alt="PostgreSQL, MySQL"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-databases-dark.svg"><img src="assets/stack-databases-light.svg" alt="PostgreSQL, MySQL, MongoDB"></picture></p>
 
 **🔧 Tools**
 
