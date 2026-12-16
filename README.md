@@ -15,21 +15,21 @@ Systems engineering at UPC, Peru. Right now I'm focused on web development.
 
 ### Tech stack
 
-**Frontend:** React, Angular, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Vite
+**💻 Languages**
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/frontend-dark.svg"><img src="assets/frontend-light.svg" alt="Frontend icons"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-languages-dark.svg"><img src="assets/stack-languages-light.svg" alt="JavaScript, TypeScript, HTML, CSS, Python, Java, C++"></picture></p>
 
-**Backend and languages:** Java, Spring Boot, Node.js, Python, C++
+**📖 Frameworks and Libraries**
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/backend-dark.svg"><img src="assets/backend-light.svg" alt="Backend and language icons"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-frameworks-dark.svg"><img src="assets/stack-frameworks-light.svg" alt="React, Angular, Spring Boot, Node.js, Tailwind CSS, Vite"></picture></p>
 
-**Databases:** PostgreSQL, MySQL
+**💾 Databases**
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/data-dark.svg"><img src="assets/data-light.svg" alt="Database icons"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-databases-dark.svg"><img src="assets/stack-databases-light.svg" alt="PostgreSQL, MySQL"></picture></p>
 
-**Tools:** Figma, Photoshop, Git, GitHub, npm, VS Code, Visual Studio, Sublime Text, Netlify, Heroku, Stack Overflow
+**🔧 Tools**
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="Tool icons"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-tools-1-dark.svg"><img src="assets/stack-tools-1-light.svg" alt="Figma, Photoshop, Git, GitHub, npm, VS Code"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-tools-2-dark.svg"><img src="assets/stack-tools-2-light.svg" alt="Visual Studio, Sublime Text, Netlify, Heroku, Stack Overflow"></picture></p>
 
 <br>
 
