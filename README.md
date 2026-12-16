@@ -23,9 +23,13 @@ Systems engineering at UPC, Peru. Right now I'm focused on web development.
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/backend-dark.svg"><img src="assets/backend-light.svg" alt="Backend and language icons"></picture></p>
 
-**Databases and tools:** PostgreSQL, MySQL, Git, Photoshop
+**Databases:** PostgreSQL, MySQL
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/data-dark.svg"><img src="assets/data-light.svg" alt="Database and tool icons"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/data-dark.svg"><img src="assets/data-light.svg" alt="Database icons"></picture></p>
+
+**Tools:** Figma, Photoshop, Git, GitHub, npm, VS Code, Visual Studio, Sublime Text, Netlify, Heroku, Stack Overflow
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="Tool icons"></picture></p>
 
 <br>
 
