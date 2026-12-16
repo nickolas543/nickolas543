@@ -3,8 +3,13 @@
 import fs from 'node:fs';
 
 const USER = 'nickolas543';
-const SKIP = ['nickolas543']; // this profile repository
-const FORKS = ['Smart-Pool-Guardian']; // team project kept as a fork; other forks are ignored
+const SKIP = [
+  'nickolas543', // this profile repository
+  // Already counted inside smart-pool-guardian-app
+  'Smart-Pool-Guardian',
+  'Smart-Pool-Guardian-FrontEnd',
+];
+const FORKS = []; // team projects kept as a fork; other forks are ignored
 const MAX = 6;
 
 const COLORS = {
