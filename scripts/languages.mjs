@@ -92,5 +92,5 @@ for (const [theme, t] of Object.entries(themes)) {
 }
 
 const readme = fs.readFileSync('README.md', 'utf8');
-fs.writeFileSync('README.md', readme.replace(/(languages-light\.svg" alt=")[^"]*/, (_, start) => start + summary));
+fs.writeFileSync('README.md', readme.replace(/(assets\/languages-light\.svg" alt=")[^"]*/, (_, start) => start + summary));
 console.log(summary);
