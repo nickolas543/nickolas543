@@ -17,7 +17,7 @@ Systems engineering at UPC, Peru. Right now I'm focused on web development.
 
 **💻 Languages**
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-languages-dark.svg"><img src="assets/stack-languages-light.svg" alt="CSS 25.5%, Java 22.3%, HTML 18.3%, JavaScript 16.2%, TypeScript 14.2%, PowerShell 3.4%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-languages-dark.svg"><img src="assets/stack-languages-light.svg" alt="CSS 27.6%, JavaScript 22.8%, Java 16.4%, HTML 16.0%, TypeScript 10.5%, PowerShell 6.7%"></picture></p>
 
 **📖 Frameworks and Libraries**
 
