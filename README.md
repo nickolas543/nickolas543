@@ -35,4 +35,4 @@ Systems engineering at UPC, Peru. Right now I'm focused on web development.
 
 ### Most used languages
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="TypeScript 44.4%, CSS 18.6%, JavaScript 14.9%, HTML 8.5%, Java 8.3%, Other 5.3%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="TypeScript 43.5%, JavaScript 21.0%, CSS 16.7%, HTML 5.6%, Java 5.2%, Other 7.8%"></picture></p>
